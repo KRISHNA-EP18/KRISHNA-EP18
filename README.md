@@ -22,6 +22,7 @@ I enjoy turning ideas into scalable software and intelligent systems, with a str
 * Scikit-learn 
 * OpenCV 
 * LangChain
+* n8n
 * NumPy
 * Pandas
 
